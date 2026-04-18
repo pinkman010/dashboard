@@ -24,6 +24,8 @@
 ## 快速开始
 
 ```bash
+git clone https://github.com/pinkman010/dashboard.git
+cd dashboard
 npm install
 npm run dev -- --host 127.0.0.1 --port 5175
 ```
@@ -124,10 +126,6 @@ src/
 ## 设计说明
 
 详细产品结构和设计取舍见 [docs/DESIGN.md](./docs/DESIGN.md)。
-
-## 演示截图
-
-本次按当前要求跳过，不作为交付物。
 
 ## 后续可扩展方向
 
